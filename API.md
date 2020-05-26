@@ -1,13 +1,23 @@
 ### Port : 3000
 ### URL : 코로나줌URL:3000
-
+#### EX) http://[코로나줌URL]:3000/api/CoronaTotalStatus
 <hr>
 
 ### 🟪 국내 코로나 현황 가져오기
-- GET /api/CoronaTotalStatus
+- 전체 결과 : GET /api/CoronaTotalStatus
+- 총 확진자 수 : GET /api/CoronaTotalStatus/TotalCase
+- 현재 격리자 수 : GET /api/CoronaTotalStatus/NowCase
+- 격리 해제 수 : GET /api/CoronaTotalStatus/TotalRecovered
+- 검사 진행 수 : GET /api/CoronaTotalStatus/NowChecking
+- 총 사망자 수 : GET /api/CoronaTotalStatus/TotalDeath
+<hr>
 
 ### 🟪  지역별 코로나 현황 가져오기
-- GET /api/CoronaCityStatus
+- 전체 결과 : GET /api/CoronaCityStatus
+- 지역별 ID로 결과 가져오기 : GET /api/CoronaCityStatus?R_id=[지역ID]
+
+`ex) /api/CoronaCityStatus?R_id=11`
+<hr>
 
 ### 🟪  확진자 정보 가져오기
 - GET /api/ConfirmerInfo
@@ -21,14 +31,17 @@
 
 `ex) 하나만 검색할 시
 /api/ConfirmerInfo?Sex=F`
+<hr>
 
 
 
 ### 🟪  지역 정보 가져오기
 - GET /api/RegionInfo
+<hr>
 
 ### 🟪  확진자 방문 장소 정보 가져오기
 - GET /api/ConfirmerVisitedPlaces
+<hr>
 
 ### 🟪  근처 선별진료소 정보 가져오기
 - GET /api/HospitalInfo
