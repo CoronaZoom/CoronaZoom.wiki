@@ -1,3 +1,16 @@
+# 파일 역할
+## html
+- index.html: 국내 코로나 현황 [Main]
+- Region.html: 지역별 코로나 현황
+- Town.html: 우리동네 코로나 현황
+- Bootstrap_index.html: 부트스트랩 index (참고용)
+## js
+- card.js: 감염 현황 카드 JSON 파싱 [index.html, Region.html에서 사용]
+- dotmap.js: JSON 파싱 + 점 찍기 [index.html에서 사용]
+- polygon.js: JSON 파싱 + 행정구역 폴리곤 그리기 [Region.html에서 사용]
+
+***
+
 # 테이블 정보
 
 ## CoronaTotalStatus [전체 결과]
