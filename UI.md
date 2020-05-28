@@ -1,5 +1,4 @@
 CoronaTotalStatus //전체 결과
-
 [{ID
 UpdateDateTime
 TotalCase //전체결과
@@ -23,7 +22,7 @@ City
 County},...]
 ConfirmerVisitedPlaces 확진자 방문장소 정보
 [{P_id
-C-id
+C_id
 VisitDate
 Lat /위도
 Lon /경도
