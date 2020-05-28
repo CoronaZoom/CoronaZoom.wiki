@@ -12,7 +12,7 @@
 ## Resources
 - jquery.ajax-cross-origin.min.js: CORS 정책 해결 위한 코드
 
-### 나머지는 부트스트랩 파일입니다.
+나머지는 부트스트랩 파일입니다.
 
 ***
 
