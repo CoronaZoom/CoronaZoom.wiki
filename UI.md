@@ -1,4 +1,4 @@
-# 파일 역할
+# 파일 목록
 ## html
 - index.html: 국내 코로나 현황 [Main]
 - Region.html: 지역별 코로나 현황
