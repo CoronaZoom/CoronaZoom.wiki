@@ -1,4 +1,5 @@
 CoronaTotalStatus //전체 결과
+
 [{ID
 UpdateDateTime
 TotalCase //전체결과
