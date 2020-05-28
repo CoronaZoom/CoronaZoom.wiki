@@ -9,6 +9,10 @@
 - dotmap.js: JSON 파싱 + 점 찍기 [index.html에서 사용]
 - polygon.js: JSON 파싱 + 행정구역 폴리곤 그리기 [Region.html에서 사용]
 - getCurrendPosition.js: 현재 위치의 위도, 경도 받아오기 [Town.html에서 사용]
+## Resources
+- jquery.ajax-cross-origin.min.js: CORS 정책 해결 위한 코드
+
+### 나머지는 부트스트랩 파일입니다.
 
 ***
 
