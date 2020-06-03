@@ -19,42 +19,42 @@
 
 # 테이블 정보 (참고용으로 위키에 써뒀어요)
 
-## CoronaTotalStatus [전체 결과]
-- ID
-- UpdateDateTime
-- TotalCase //전체결과
-- TotalRecovered //격리해제수
-- NowCase //격리자수
-- TotalDeath //총사망자수
-- NowChecking},...] //검사진행수
+## CoronaTotalStatus [전체적인 감염증 현황 정보]
+- ID // ID
+- UpdateDateTime // 날짜 및 시간
+- TotalCase // 총 확진자
+- TotalRecovered // 격리해제
+- NowCase // 격리중
+- TotalDeath // 사망
+- NowChecking // 검사중
 
-## ConfirmerInfo 확진자 정보
-- C_id
-- Status
-- Birthyear
-- Sex
-- R_if
-- InfectionRoute
-- H_id
+## ConfirmerInfo [확진자 정보]
+- C_id // 확진자 ID
+- Status // 상태
+- Birthyear // 출생년도
+- Sex // 성별
+- R_if // 지역별 ID
+- InfectionRoute // 감염경로
+- H_id // 입원기관
 - UpperRegld
-- ConfirmDate},...]
+- ConfirmDate // 확진날짜
 
-## RegionInfo 지역정보
-- R_id
-- City
-- County},...]
+## RegionInfo [지역 정보]
+- R_id // 행정구역 코드
+- City // 시/도
+- County // 시/군/구
 
-## ConfirmerVisitedPlaces 확진자 방문장소 정보
-- P_id
-- C_id
-- VisitDate
-- Lat /위도
-- Lon /경도
-- AdditionalInfo},...]
+## ConfirmerVisitedPlaces [확진자 방문장소 정보]
+- P_id // 방문장소 ID
+- C_id // 확진자 ID
+- VisitDate // 방문한 시각
+- Lat // 위도
+- Lon // 경도
+- AdditionalInfo // 비고
 
-## HospitalInfo 선별진료소 정보
-- H_id //
-- H_name
-- R_id
-- Phone
-- SignCode},...]
+## HospitalInfo [선별진료소 정보]
+- H_id // 진료소 ID
+- H_name // 진료소 이름
+- R_id // 지역 ID
+- Phone // 전화번호
+- SignCode // 구분코드
