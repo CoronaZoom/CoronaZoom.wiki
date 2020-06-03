@@ -19,7 +19,7 @@
 
 # 테이블 정보 (참고용으로 위키에 써뒀어요)
 
-## CoronaTotalStatus [전체적인 감염증 현황 정보]
+## CoronaTotalStatus [감염증 현황]
 - ID // ID
 - UpdateDateTime // 날짜 및 시간
 - TotalCase // 총 확진자
@@ -28,7 +28,7 @@
 - TotalDeath // 사망
 - NowChecking // 검사중
 
-## ConfirmerInfo [확진자 정보]
+## ConfirmerInfo [확진자 기본 정보]
 - C_id // 확진자 ID
 - Status // 상태
 - Birthyear // 출생년도
@@ -39,12 +39,7 @@
 - UpperRegld
 - ConfirmDate // 확진날짜
 
-## RegionInfo [지역 정보]
-- R_id // 행정구역 코드
-- City // 시/도
-- County // 시/군/구
-
-## ConfirmerVisitedPlaces [확진자 방문장소 정보]
+## ConfirmerVisitedPlaces [확진자 방문 장소]
 - P_id // 방문장소 ID
 - C_id // 확진자 ID
 - VisitDate // 방문한 시각
@@ -52,9 +47,24 @@
 - Lon // 경도
 - AdditionalInfo // 비고
 
-## HospitalInfo [선별진료소 정보]
+## RegionInfo [지역 정보]
+- R_id // 행정구역 코드
+- City // 시/도
+- County // 시/군/구
+
+## CoronaCityStatus [지역별 확진자 수]
+- R_id // 지역별 ID
+- RegionCase // 총 확진자
+- RegionNow // 격리중
+- RegionRecovered // 격리해제
+- RegionDeath // 사망
+
+## HospitalInfo [진료소 리스트]
 - H_id // 진료소 ID
 - H_name // 진료소 이름
 - R_id // 지역 ID
 - Phone // 전화번호
 - SignCode // 구분코드
+> A0: 국민안심병원
+> 97: 코로나 검사 실시기관
+> 99: 코로나 선변진료소 운영기관
