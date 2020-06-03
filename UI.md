@@ -33,7 +33,7 @@
 - Status // 상태
 - Birthyear // 출생년도
 - Sex // 성별
-- R_if // 지역별 ID
+- R_id // 지역별 ID
 - InfectionRoute // 감염경로
 - H_id // 입원기관
 - UpperRegld
